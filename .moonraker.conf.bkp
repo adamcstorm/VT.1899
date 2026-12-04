@@ -171,3 +171,10 @@ repo = mjonuschat/aldis
 path = ~/aldis
 managed_services = aldis
 
+[update_manager wobblescope]
+type = executable
+channel = stable
+repo = mjonuschat/wobblescope
+path = ~/wobblescope
+managed_services = wobblescope
+

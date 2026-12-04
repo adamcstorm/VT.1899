@@ -3,7 +3,7 @@
   "ams": {
     "afc_upgrade_notice_shown": false
   },
-  "config_version": 35,
+  "config_version": 36,
   "dark_mode": true,
   "display": {
     "animations_enabled": false,
@@ -14,9 +14,9 @@
     "gcode_render_mode": 0,
     "glass_probe": {
       "board": "fbdev/4c/100bm/800x480/32bpp",
-      "frame_ms": 7.293899,
+      "frame_ms": 17.925397,
       "passed": false,
-      "version": "1.1.1 (334379d)"
+      "version": "1.1.2 (c778a89)"
     },
     "gpu_3d_blocked": false,
     "gpu_blur_blocked": false,
@@ -67,15 +67,6 @@
   ],
   "print_start_history": {
     "entries": [
-      {
-        "phases": {
-          "HOMING": 4
-        },
-        "temp_bucket": 1,
-        "timestamp": 1793540379,
-        "total": 13,
-        "window": 1
-      },
       {
         "phases": {
           "HOMING": 5
@@ -201,6 +192,14 @@
         "timestamp": 1795153120,
         "total": 655,
         "window": 1
+      },
+      {
+        "heating": 462,
+        "phases": {},
+        "temp_bucket": 1,
+        "timestamp": 1796094946,
+        "total": 13,
+        "window": 1
       }
     ]
   },
@@ -213,7 +212,7 @@
         "toolhead_style": 0
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"crossbar_PLA_7h2m.gcode\",\"job_id\":\"00066C\",\"object_height\":10.0,\"start_time\":1795539043.327642}"
+        "last_occupied": "{\"filename\":\"Voron_Design_Cube_v7_PLA_22m57s.gcode\",\"job_id\":\"00066D\",\"object_height\":30.0,\"start_time\":1796094932.5164764}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -324,7 +323,7 @@
             "temperature_sensor BoxTurtle",
             "temperature_sensor OWLFC_Mini"
           ],
-          "timestamp": "2026-11-29T22:07:38Z"
+          "timestamp": "2026-12-04T05:34:00Z"
         },
         "optional": [
           "fan_generic internal_fan",
@@ -397,20 +396,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 0.0
+            "used_h": 0.3727777777777675
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 0.0
+            "used_h": 0.3727777777777675
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 0.0
+            "used_h": 0.3727777777777675
           }
         },
-        "total_h": 0.0
+        "total_h": 0.3727777777777675
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
