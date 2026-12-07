@@ -72,15 +72,6 @@
           "HOMING": 5
         },
         "temp_bucket": 1,
-        "timestamp": 1793672834,
-        "total": 12,
-        "window": 1
-      },
-      {
-        "phases": {
-          "HOMING": 5
-        },
-        "temp_bucket": 1,
         "timestamp": 1793845407,
         "total": 13,
         "window": 1
@@ -205,6 +196,16 @@
         "timestamp": 1796452851,
         "total": 235,
         "window": 1
+      },
+      {
+        "heating": 626,
+        "phases": {
+          "HOMING": 12
+        },
+        "temp_bucket": 1,
+        "timestamp": 1796585538,
+        "total": 15,
+        "window": 1
       }
     ]
   },
@@ -217,7 +218,7 @@
         "toolhead_style": 0
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Rail Stop_ABS_2m30s.gcode\",\"job_id\":\"000670\",\"object_height\":5.6,\"start_time\":1796452616.4579797}",
+        "last_occupied": "{\"filename\":\"calicat_PLA_13m9s.gcode\",\"job_id\":\"000671\",\"object_height\":35.0,\"start_time\":1796585523.099627}",
         "outlines": "{\"filename\":\"Rail Stop_ABS_2m30s.gcode\",\"objects\":[[[137.5,146.0],[137.8,145.3],[138.5,145.0],[158.5,145.0],[159.3,145.4],[159.5,146.1],[159.2,146.8],[151.0,154.9],[150.6,155.0],[140.9,155.0],[140.2,154.7],[137.5,151.9],[137.5,146.0]]]}"
       },
       "default_macros": {
@@ -402,20 +403,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 0.4916666666666512
+            "used_h": 0.5874999999999978
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 0.4916666666666512
+            "used_h": 0.5874999999999978
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 0.4916666666666512
+            "used_h": 0.5874999999999978
           }
         },
-        "total_h": 0.4916666666666512
+        "total_h": 0.5874999999999978
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
