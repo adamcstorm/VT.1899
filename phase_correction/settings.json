@@ -1,0 +1,6 @@
+{
+ "settings": {
+  "accel_chip": "adxl345"
+ },
+ "version": 1
+}

@@ -72,15 +72,6 @@
           "HOMING": 5
         },
         "temp_bucket": 1,
-        "timestamp": 1793845407,
-        "total": 13,
-        "window": 1
-      },
-      {
-        "phases": {
-          "HOMING": 5
-        },
-        "temp_bucket": 1,
         "timestamp": 1793895364,
         "total": 12,
         "window": 1
@@ -204,6 +195,16 @@
         },
         "temp_bucket": 1,
         "timestamp": 1796585538,
+        "total": 15,
+        "window": 1
+      },
+      {
+        "heating": 425,
+        "phases": {
+          "HOMING": 11
+        },
+        "temp_bucket": 1,
+        "timestamp": 1796622111,
         "total": 15,
         "window": 1
       }
@@ -330,7 +331,7 @@
             "temperature_sensor BoxTurtle",
             "temperature_sensor OWLFC_Mini"
           ],
-          "timestamp": "2026-12-06T05:25:40Z"
+          "timestamp": "2026-12-07T05:39:57Z"
         },
         "optional": [
           "fan_generic internal_fan",
@@ -403,20 +404,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 0.5874999999999978
+            "used_h": 0.7875000000000291
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 0.5874999999999978
+            "used_h": 0.7875000000000291
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 0.5874999999999978
+            "used_h": 0.7875000000000291
           }
         },
-        "total_h": 0.5874999999999978
+        "total_h": 0.7875000000000291
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -556,7 +557,10 @@
       "type": "Voron Trident",
       "type_mismatch_shown_for": "Voron Trident",
       "wizard_completed": true,
-      "z_movement_style": 0
+      "z_movement_style": 0,
+      "z_offset": {
+        "step_index": 1
+      }
     },
     "show_printer_switcher": false
   },
