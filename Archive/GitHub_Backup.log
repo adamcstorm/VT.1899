@@ -72744,3 +72744,25 @@ head: cannot open '/home/astorm/fluidd/.version' for reading: No such file or di
 From https://github.com/adamcstorm/VT.1899
  * branch              main       -> FETCH_HEAD
 Already up to date.
+[main 1a8ad9ca] Autocommit from 2026-12-07 00:00:03
+ 21 files changed, 103284 insertions(+), 35 deletions(-)
+ create mode 100644 moonraker.conf.bak-phase-correction-20261206-214959
+ create mode 100644 phase_correction/calibration-20261206-223832.json
+ create mode 100644 phase_correction/calibration-20261206-223832.png
+ create mode 100644 phase_correction/calibration-20261206-230238.json
+ create mode 100644 phase_correction/calibration-20261206-230238.png
+ create mode 100644 phase_correction/profile.json
+ create mode 100644 phase_correction/profile.prev.json
+ create mode 100644 phase_correction/report.log
+ create mode 100644 phase_correction/settings.json
+ create mode 100644 phase_correction/verify-20261206-225244.json
+ create mode 100644 phase_correction/verify-20261206-225244.png
+ create mode 100644 phase_correction/verify-20261206-231653.json
+ create mode 100644 phase_correction/verify-20261206-231653.png
+To https://github.com/adamcstorm/VT.1899.git
+   affb21ee..1a8ad9ca  main -> main
+sqlite based history database found! Copying...
+head: cannot open '/home/astorm/fluidd/.version' for reading: No such file or directory
+From https://github.com/adamcstorm/VT.1899
+ * branch              main       -> FETCH_HEAD
+Already up to date.

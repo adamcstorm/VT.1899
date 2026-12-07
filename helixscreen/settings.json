@@ -69,33 +69,6 @@
     "entries": [
       {
         "phases": {
-          "HOMING": 5
-        },
-        "temp_bucket": 1,
-        "timestamp": 1793895364,
-        "total": 12,
-        "window": 1
-      },
-      {
-        "phases": {
-          "HOMING": 1380
-        },
-        "temp_bucket": 1,
-        "timestamp": 1794638777,
-        "total": 1392,
-        "window": 1
-      },
-      {
-        "phases": {
-          "HOMING": 37
-        },
-        "temp_bucket": 2,
-        "timestamp": 1794424618,
-        "total": 50,
-        "window": 1
-      },
-      {
-        "phases": {
           "HOMING": 44
         },
         "temp_bucket": 2,
@@ -207,6 +180,35 @@
         "timestamp": 1796622111,
         "total": 15,
         "window": 1
+      },
+      {
+        "heating": 52,
+        "phases": {},
+        "skipped": [],
+        "temp_bucket": 1,
+        "timestamp": 1796623611,
+        "total": 14,
+        "window": 1
+      },
+      {
+        "heating": 17,
+        "phases": {
+          "HOMING": 13
+        },
+        "temp_bucket": 1,
+        "timestamp": 1796625128,
+        "total": 14,
+        "window": 1
+      },
+      {
+        "heating": 17,
+        "phases": {
+          "HOMING": 12
+        },
+        "temp_bucket": 1,
+        "timestamp": 1796625271,
+        "total": 13,
+        "window": 1
       }
     ]
   },
@@ -219,8 +221,8 @@
         "toolhead_style": 0
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"calicat_PLA_13m9s.gcode\",\"job_id\":\"000671\",\"object_height\":35.0,\"start_time\":1796585523.099627}",
-        "outlines": "{\"filename\":\"Rail Stop_ABS_2m30s.gcode\",\"objects\":[[[137.5,146.0],[137.8,145.3],[138.5,145.0],[158.5,145.0],[159.3,145.4],[159.5,146.1],[159.2,146.8],[151.0,154.9],[150.6,155.0],[140.9,155.0],[140.2,154.7],[137.5,151.9],[137.5,146.0]]]}"
+        "last_occupied": "{\"filename\":\"Voron_Design_Cube_v7_PLA_22m57s.gcode\",\"job_id\":\"000675\",\"object_height\":30.0,\"start_time\":1796625258.3291223}",
+        "outlines": "{\"filename\":\"Voron_Design_Cube_v7_PLA_22m57s.gcode\",\"objects\":[[[133.5,135.0],[163.5,135.0],[163.5,165.0],[133.5,165.0],[133.5,135.0]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -404,20 +406,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 0.7875000000000291
+            "used_h": 1.7375000000001775
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 0.7875000000000291
+            "used_h": 1.7375000000001775
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 0.7875000000000291
+            "used_h": 1.7375000000001775
           }
         },
-        "total_h": 0.7875000000000291
+        "total_h": 1.7375000000001775
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
