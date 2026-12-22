@@ -14,9 +14,9 @@
     "gcode_render_mode": 0,
     "glass_probe": {
       "board": "fbdev/4c/100bm/800x480/32bpp",
-      "frame_ms": 7.256774,
+      "frame_ms": 7.476612,
       "passed": false,
-      "version": "1.1.3 (51228a1)"
+      "version": "1.1.4 (fc308b7)"
     },
     "gpu_3d_blocked": false,
     "gpu_blur_blocked": false,
@@ -67,60 +67,6 @@
   ],
   "print_start_history": {
     "entries": [
-      {
-        "phases": {
-          "HOMING": 44
-        },
-        "temp_bucket": 2,
-        "timestamp": 1794639572,
-        "total": 57,
-        "window": 1
-      },
-      {
-        "phases": {
-          "HOMING": 43
-        },
-        "temp_bucket": 2,
-        "timestamp": 1794668292,
-        "total": 55,
-        "window": 1
-      },
-      {
-        "phases": {
-          "HOMING": 10
-        },
-        "temp_bucket": 2,
-        "timestamp": 1794673218,
-        "total": 356,
-        "window": 1
-      },
-      {
-        "phases": {
-          "HOMING": 7
-        },
-        "temp_bucket": 2,
-        "timestamp": 1794674395,
-        "total": 61,
-        "window": 1
-      },
-      {
-        "phases": {
-          "HOMING": 36
-        },
-        "temp_bucket": 2,
-        "timestamp": 1794674493,
-        "total": 50,
-        "window": 1
-      },
-      {
-        "phases": {
-          "HOMING": 4
-        },
-        "temp_bucket": 2,
-        "timestamp": 1795153120,
-        "total": 655,
-        "window": 1
-      },
       {
         "heating": 462,
         "phases": {},
@@ -209,6 +155,66 @@
         "timestamp": 1796625271,
         "total": 13,
         "window": 1
+      },
+      {
+        "heating": 210,
+        "phases": {
+          "HOMING": 13
+        },
+        "temp_bucket": 2,
+        "timestamp": 1797905270,
+        "total": 18,
+        "window": 1
+      },
+      {
+        "heating": 192,
+        "phases": {
+          "HOMING": 9
+        },
+        "temp_bucket": 2,
+        "timestamp": 1797906881,
+        "total": 14,
+        "window": 1
+      },
+      {
+        "heating": 73,
+        "phases": {
+          "HOMING": 12
+        },
+        "temp_bucket": 2,
+        "timestamp": 1797908372,
+        "total": 14,
+        "window": 1
+      },
+      {
+        "heating": 77,
+        "phases": {
+          "HOMING": 12
+        },
+        "temp_bucket": 2,
+        "timestamp": 1797909131,
+        "total": 13,
+        "window": 1
+      },
+      {
+        "heating": 450,
+        "phases": {
+          "HOMING": 9
+        },
+        "temp_bucket": 1,
+        "timestamp": 1797911313,
+        "total": 13,
+        "window": 1
+      },
+      {
+        "heating": 282,
+        "phases": {
+          "HOMING": 9
+        },
+        "temp_bucket": 2,
+        "timestamp": 1797913704,
+        "total": 14,
+        "window": 1
       }
     ]
   },
@@ -221,8 +227,8 @@
         "toolhead_style": 0
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Voron_Design_Cube_v7_PLA_22m57s.gcode\",\"job_id\":\"000675\",\"object_height\":30.0,\"start_time\":1796625258.3291223}",
-        "outlines": "{\"filename\":\"Voron_Design_Cube_v7_PLA_22m57s.gcode\",\"objects\":[[[133.5,135.0],[163.5,135.0],[163.5,165.0],[133.5,165.0],[133.5,135.0]]]}"
+        "last_occupied": "{\"filename\":\"Voron_Design_Cube_v7_PLA_32m57s.gcode\",\"job_id\":\"00067B\",\"object_height\":30.0,\"start_time\":1797913690.7356431}",
+        "outlines": "{\"filename\":\"Voron_Design_Cube_v7_PLA_32m57s.gcode\",\"objects\":[[[113.6,122.8],[113.7,121.8],[114.3,120.9],[115.5,120.0],[116.6,119.8],[185.6,119.8],[186.6,120.0],[187.9,120.9],[188.4,121.8],[188.6,122.8],[188.6,148.8],[188.4,149.9],[187.9,150.8],[187.1,151.4],[185.6,151.8],[116.6,151.8],[115.5,151.7],[114.6,151.1],[114.0,150.3],[113.6,148.8],[113.6,122.8]],[[134.5,159.1],[164.5,159.1],[164.5,189.1],[134.5,189.1],[134.5,159.1]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -333,7 +339,7 @@
             "temperature_sensor BoxTurtle",
             "temperature_sensor OWLFC_Mini"
           ],
-          "timestamp": "2026-12-18T17:36:12Z"
+          "timestamp": "2026-12-22T02:03:43Z"
         },
         "optional": [
           "fan_generic internal_fan",
@@ -406,20 +412,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 1.7375000000001775
+            "used_h": 3.941111111111633
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 1.7375000000001775
+            "used_h": 3.941111111111633
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 1.7375000000001775
+            "used_h": 3.941111111111633
           }
         },
-        "total_h": 1.7375000000001775
+        "total_h": 3.941111111111633
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
