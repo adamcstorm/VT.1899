@@ -14,9 +14,9 @@
     "gcode_render_mode": 0,
     "glass_probe": {
       "board": "fbdev/4c/100bm/800x480/32bpp",
-      "frame_ms": 7.476612,
+      "frame_ms": 7.588137,
       "passed": false,
-      "version": "1.1.4 (fc308b7)"
+      "version": "1.1.5 (7304fe2)"
     },
     "gpu_3d_blocked": false,
     "gpu_blur_blocked": false,
@@ -67,35 +67,6 @@
   ],
   "print_start_history": {
     "entries": [
-      {
-        "heating": 462,
-        "phases": {},
-        "temp_bucket": 1,
-        "timestamp": 1796094946,
-        "total": 13,
-        "window": 1
-      },
-      {
-        "heating": 18,
-        "phases": {
-          "SOAKING": 36
-        },
-        "temp_bucket": 2,
-        "timestamp": 1796444039,
-        "total": 49,
-        "window": 1
-      },
-      {
-        "heating": 0,
-        "phases": {
-          "HOMING": 12,
-          "SOAKING": 133
-        },
-        "temp_bucket": 2,
-        "timestamp": 1796447569,
-        "total": 146,
-        "window": 1
-      },
       {
         "heating": 137,
         "phases": {
@@ -215,6 +186,36 @@
         "timestamp": 1797913704,
         "total": 14,
         "window": 1
+      },
+      {
+        "heating": 628,
+        "phases": {
+          "HOMING": 11
+        },
+        "temp_bucket": 1,
+        "timestamp": 1798001387,
+        "total": 15,
+        "window": 1
+      },
+      {
+        "heating": 255,
+        "phases": {
+          "HOMING": 9
+        },
+        "temp_bucket": 2,
+        "timestamp": 1798003091,
+        "total": 14,
+        "window": 1
+      },
+      {
+        "heating": 248,
+        "phases": {
+          "HOMING": 9
+        },
+        "temp_bucket": 2,
+        "timestamp": 1798004876,
+        "total": 14,
+        "window": 1
       }
     ]
   },
@@ -227,8 +228,8 @@
         "toolhead_style": 0
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Voron_Design_Cube_v7_PLA_32m57s.gcode\",\"job_id\":\"00067B\",\"object_height\":30.0,\"start_time\":1797913690.7356431}",
-        "outlines": "{\"filename\":\"Voron_Design_Cube_v7_PLA_32m57s.gcode\",\"objects\":[[[113.6,122.8],[113.7,121.8],[114.3,120.9],[115.5,120.0],[116.6,119.8],[185.6,119.8],[186.6,120.0],[187.9,120.9],[188.4,121.8],[188.6,122.8],[188.6,148.8],[188.4,149.9],[187.9,150.8],[187.1,151.4],[185.6,151.8],[116.6,151.8],[115.5,151.7],[114.6,151.1],[114.0,150.3],[113.6,148.8],[113.6,122.8]],[[134.5,159.1],[164.5,159.1],[164.5,189.1],[134.5,189.1],[134.5,159.1]]]}"
+        "last_occupied": "{\"filename\":\"Voron_Design_Cube_v7_PLA_22m27s.gcode\",\"job_id\":\"00067D\",\"object_height\":30.0,\"start_time\":1798003077.5135753}",
+        "outlines": "{\"filename\":\"Voron_Design_Cube_v7_PLA_22m27s.gcode\",\"objects\":[[[133.5,135.0],[163.5,135.0],[163.5,165.0],[133.5,165.0],[133.5,135.0]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -339,7 +340,7 @@
             "temperature_sensor BoxTurtle",
             "temperature_sensor OWLFC_Mini"
           ],
-          "timestamp": "2026-12-22T22:55:52Z"
+          "timestamp": "2026-12-23T05:46:57Z"
         },
         "optional": [
           "fan_generic internal_fan",
@@ -412,20 +413,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 3.941111111111633
+            "used_h": 4.792222222222877
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 3.941111111111633
+            "used_h": 4.792222222222877
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 3.941111111111633
+            "used_h": 4.792222222222877
           }
         },
-        "total_h": 3.941111111111633
+        "total_h": 4.792222222222877
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
