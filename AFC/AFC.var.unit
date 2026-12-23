@@ -6,7 +6,7 @@
             "hub": "BoxTurtle",
             "extruder": "extruder",
             "buffer": "BoxTurtle",
-            "buffer_status": "Neutral",
+            "buffer_status": "Advancing",
             "lane": 1,
             "map": "T0",
             "current_map": "T0",
@@ -43,7 +43,7 @@
             "hub": "BoxTurtle",
             "extruder": "extruder",
             "buffer": "BoxTurtle",
-            "buffer_status": "Neutral",
+            "buffer_status": "Advancing",
             "lane": 2,
             "map": "T1",
             "current_map": "T1",
@@ -80,13 +80,13 @@
             "hub": "BoxTurtle",
             "extruder": "extruder",
             "buffer": "BoxTurtle",
-            "buffer_status": "Neutral",
+            "buffer_status": "Advancing",
             "lane": 3,
             "map": "T2",
             "current_map": "T2",
             "load": true,
             "prep": true,
-            "tool_loaded": true,
+            "tool_loaded": false,
             "loaded_to_hub": true,
             "material": "PLA",
             "density": 1.24,
@@ -101,13 +101,13 @@
             "multi_color_hexes": [],
             "color_mode": "",
             "filament_id": "",
-            "weight": 455.0521122123416,
+            "weight": 454.31180395944875,
             "extruder_temp": null,
             "bed_temp": null,
             "runout_lane": null,
-            "filament_status": "In Tool",
-            "filament_status_led": "#00007f",
-            "status": "Tooled",
+            "filament_status": "Ready",
+            "filament_status_led": "#004c00",
+            "status": "Loaded",
             "dist_hub": 107.53,
             "td1_data": {}
         },
@@ -117,7 +117,7 @@
             "hub": "BoxTurtle",
             "extruder": "extruder",
             "buffer": "BoxTurtle",
-            "buffer_status": "Neutral",
+            "buffer_status": "Advancing",
             "lane": 4,
             "map": "T3",
             "current_map": "T3",
@@ -144,7 +144,7 @@
             "runout_lane": null,
             "filament_status": "Ready",
             "filament_status_led": "#004c00",
-            "status": "None",
+            "status": "Loaded",
             "dist_hub": 174.27,
             "td1_data": {}
         }
@@ -226,13 +226,13 @@
         }
     },
     "system": {
-        "current_load": "lane3",
+        "current_load": null,
         "num_units": 2,
         "num_lanes": 6,
         "num_extruders": 1,
         "extruders": {
             "extruder": {
-                "lane_loaded": "lane3"
+                "lane_loaded": null
             }
         },
         "bypass": {
