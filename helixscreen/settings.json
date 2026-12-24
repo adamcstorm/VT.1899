@@ -68,45 +68,6 @@
   "print_start_history": {
     "entries": [
       {
-        "heating": 626,
-        "phases": {
-          "HOMING": 12
-        },
-        "temp_bucket": 1,
-        "timestamp": 1796585538,
-        "total": 15,
-        "window": 1
-      },
-      {
-        "heating": 425,
-        "phases": {
-          "HOMING": 11
-        },
-        "temp_bucket": 1,
-        "timestamp": 1796622111,
-        "total": 15,
-        "window": 1
-      },
-      {
-        "heating": 52,
-        "phases": {},
-        "skipped": [],
-        "temp_bucket": 1,
-        "timestamp": 1796623611,
-        "total": 14,
-        "window": 1
-      },
-      {
-        "heating": 17,
-        "phases": {
-          "HOMING": 13
-        },
-        "temp_bucket": 1,
-        "timestamp": 1796625128,
-        "total": 14,
-        "window": 1
-      },
-      {
         "heating": 17,
         "phases": {
           "HOMING": 12
@@ -215,6 +176,46 @@
         "timestamp": 1798006554,
         "total": 14,
         "window": 1
+      },
+      {
+        "heating": 458,
+        "phases": {
+          "HOMING": 11
+        },
+        "temp_bucket": 1,
+        "timestamp": 1798053761,
+        "total": 15,
+        "window": 1
+      },
+      {
+        "heating": 458,
+        "phases": {
+          "HOMING": 11
+        },
+        "temp_bucket": 1,
+        "timestamp": 1798056872,
+        "total": 15,
+        "window": 1
+      },
+      {
+        "heating": 353,
+        "phases": {
+          "HOMING": 11
+        },
+        "temp_bucket": 1,
+        "timestamp": 1798061702,
+        "total": 15,
+        "window": 1
+      },
+      {
+        "heating": 248,
+        "phases": {
+          "HOMING": 9
+        },
+        "temp_bucket": 2,
+        "timestamp": 1798062758,
+        "total": 14,
+        "window": 1
       }
     ]
   },
@@ -227,8 +228,8 @@
         "toolhead_style": 0
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Case_A_v5_PLA_42m52s.gcode\",\"job_id\":\"00067F\",\"object_height\":6.4,\"start_time\":1798006540.7761996}",
-        "outlines": "{\"filename\":\"Case_A_v5_PLA_42m52s.gcode\",\"objects\":[[[149.9,164.7],[151.9,162.7],[187.9,162.7],[189.9,164.7],[189.9,196.7],[187.9,198.7],[151.9,198.7],[149.9,196.7],[149.9,164.7]],[[149.7,103.3],[151.7,101.3],[187.7,101.3],[189.7,103.3],[189.7,135.3],[187.7,137.3],[151.7,137.3],[149.7,135.3],[149.7,103.3]],[[108.8,164.7],[110.8,162.7],[146.8,162.7],[148.8,164.7],[148.8,196.7],[146.8,198.7],[110.8,198.7],[108.8,196.7],[108.8,164.7]],[[108.2,103.7],[110.2,101.7],[146.2,101.7],[148.2,103.7],[148.2,135.7],[146.2,137.7],[110.2,137.7],[108.2,135.7],[108.2,103.7]],[[99.0,139.3],[99.1,138.6],[99.8,138.0],[100.7,137.8],[101.3,138.1],[109.6,147.2],[109.6,156.2],[101.5,165.1],[100.9,165.5],[100.5,165.6],[99.8,165.4],[99.4,165.1],[99.1,164.7],[99.0,164.1],[99.0,139.3]],[[188.0,145.2],[195.4,135.6],[196.0,135.2],[196.5,135.1],[196.9,135.2],[197.6,135.6],[197.9,135.9],[198.0,136.6],[198.0,162.7],[197.9,163.4],[197.2,164.1],[196.2,164.2],[195.4,163.7],[188.0,154.2],[188.0,145.2]],[[152.4,132.7],[186.8,132.7],[186.8,167.1],[152.4,167.1]],[[111.3,132.5],[145.7,132.5],[145.7,166.8],[111.3,166.8]]]}"
+        "last_occupied": "{\"filename\":\"3DBenchy_PLA_27m55s.gcode\",\"job_id\":\"000683\",\"object_height\":48.0,\"start_time\":1798062744.2073803}",
+        "outlines": "{\"filename\":\"3DBenchy_PLA_27m55s.gcode\",\"objects\":[[[118.5,134.5],[178.5,134.5],[178.5,165.5],[118.5,165.5]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -339,7 +340,7 @@
             "temperature_sensor BoxTurtle",
             "temperature_sensor OWLFC_Mini"
           ],
-          "timestamp": "2026-12-23T16:02:10Z"
+          "timestamp": "2026-12-23T21:34:11Z"
         },
         "optional": [
           "fan_generic internal_fan",
@@ -412,20 +413,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 5.772777777778586
+            "used_h": 6.821944444445417
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 5.772777777778586
+            "used_h": 6.821944444445417
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 5.772777777778586
+            "used_h": 6.821944444445417
           }
         },
-        "total_h": 5.772777777778586
+        "total_h": 6.821944444445417
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
