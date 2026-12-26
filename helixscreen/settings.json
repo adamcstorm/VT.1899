@@ -227,8 +227,8 @@
         "toolhead_style": 0
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"yoto-mini-3rd-gen-charging-dock_PLA_4h16m.gcode\",\"job_id\":\"000685\",\"object_height\":81.0,\"start_time\":1798233096.4319766}",
-        "outlines": "{\"filename\":\"yoto-mini-3rd-gen-charging-dock_PLA_4h16m.gcode\",\"objects\":[[[51.1,124.8],[51.5,123.3],[52.5,121.9],[53.9,121.0],[55.7,120.7],[221.6,120.7],[223.3,121.0],[224.4,121.6],[225.4,122.5],[225.9,123.5],[226.1,124.8],[226.1,186.7],[225.9,188.0],[225.2,189.1],[224.1,190.1],[222.8,190.6],[221.6,190.7],[55.7,190.7],[53.9,190.4],[52.9,189.9],[52.1,189.1],[51.5,188.2],[51.2,186.9],[51.1,124.8]],[[48.3,117.8],[229.0,117.8],[229.0,263.5],[48.3,263.5],[48.3,117.8]]]}"
+        "last_occupied": "{\"filename\":\"Organizer_kokardka_PLA_4h13m.gcode\",\"job_id\":\"000686\",\"object_height\":74.4,\"start_time\":1798256491.5715168}",
+        "outlines": "{\"filename\":\"Organizer_kokardka_PLA_4h13m.gcode\",\"objects\":[[[63.5,100.4],[233.5,100.4],[233.5,199.6],[63.5,199.6]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -412,20 +412,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 13.373055555540372
+            "used_h": 15.388888888867575
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 13.373055555540372
+            "used_h": 15.388888888867575
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 13.373055555540372
+            "used_h": 15.388888888867575
           }
         },
-        "total_h": 13.373055555540372
+        "total_h": 15.388888888867575
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
