@@ -14,9 +14,9 @@
     "gcode_render_mode": 0,
     "glass_probe": {
       "board": "fbdev/4c/100bm/800x480/32bpp",
-      "frame_ms": 7.588137,
+      "frame_ms": 7.151616,
       "passed": false,
-      "version": "1.1.5 (7304fe2)"
+      "version": "1.1.6 (0cae726)"
     },
     "gpu_3d_blocked": false,
     "gpu_blur_blocked": false,
@@ -67,26 +67,6 @@
   ],
   "print_start_history": {
     "entries": [
-      {
-        "heating": 17,
-        "phases": {
-          "HOMING": 12
-        },
-        "temp_bucket": 1,
-        "timestamp": 1796625271,
-        "total": 13,
-        "window": 1
-      },
-      {
-        "heating": 210,
-        "phases": {
-          "HOMING": 13
-        },
-        "temp_bucket": 2,
-        "timestamp": 1797905270,
-        "total": 18,
-        "window": 1
-      },
       {
         "heating": 192,
         "phases": {
@@ -216,6 +196,25 @@
         "timestamp": 1798062758,
         "total": 14,
         "window": 1
+      },
+      {
+        "heating": 624,
+        "phases": {
+          "HOMING": 11
+        },
+        "temp_bucket": 1,
+        "timestamp": 1798232752,
+        "total": 14,
+        "window": 1
+      },
+      {
+        "heating": 116,
+        "phases": {},
+        "skipped": [],
+        "temp_bucket": 2,
+        "timestamp": 1798233111,
+        "total": 23,
+        "window": 1
       }
     ]
   },
@@ -228,7 +227,7 @@
         "toolhead_style": 0
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"3DBenchy_PLA_27m55s.gcode\",\"job_id\":\"000683\",\"object_height\":48.0,\"start_time\":1798062744.2073803}",
+        "last_occupied": "{\"filename\":\"yoto-mini-3rd-gen-charging-dock_PLA_4h16m.gcode\",\"job_id\":\"000684\",\"object_height\":81.0,\"start_time\":1798232737.4487784}",
         "outlines": "{\"filename\":\"3DBenchy_PLA_27m55s.gcode\",\"objects\":[[[118.5,134.5],[178.5,134.5],[178.5,165.5],[118.5,165.5]]]}"
       },
       "default_macros": {
@@ -340,7 +339,7 @@
             "temperature_sensor BoxTurtle",
             "temperature_sensor OWLFC_Mini"
           ],
-          "timestamp": "2026-12-23T21:34:11Z"
+          "timestamp": "2026-12-25T21:04:04Z"
         },
         "optional": [
           "fan_generic internal_fan",
@@ -413,20 +412,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 6.821944444445417
+            "used_h": 9.534722222218711
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 6.821944444445417
+            "used_h": 9.534722222218711
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 6.821944444445417
+            "used_h": 9.534722222218711
           }
         },
-        "total_h": 6.821944444445417
+        "total_h": 9.534722222218711
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
