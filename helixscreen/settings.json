@@ -68,16 +68,6 @@
   "print_start_history": {
     "entries": [
       {
-        "heating": 192,
-        "phases": {
-          "HOMING": 9
-        },
-        "temp_bucket": 2,
-        "timestamp": 1797906881,
-        "total": 14,
-        "window": 1
-      },
-      {
         "heating": 73,
         "phases": {
           "HOMING": 12
@@ -215,6 +205,16 @@
         "timestamp": 1798233111,
         "total": 23,
         "window": 1
+      },
+      {
+        "heating": 592,
+        "phases": {
+          "HOMING": 8
+        },
+        "temp_bucket": 1,
+        "timestamp": 1798256507,
+        "total": 15,
+        "window": 1
       }
     ]
   },
@@ -227,8 +227,8 @@
         "toolhead_style": 0
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"yoto-mini-3rd-gen-charging-dock_PLA_4h16m.gcode\",\"job_id\":\"000684\",\"object_height\":81.0,\"start_time\":1798232737.4487784}",
-        "outlines": "{\"filename\":\"3DBenchy_PLA_27m55s.gcode\",\"objects\":[[[118.5,134.5],[178.5,134.5],[178.5,165.5],[118.5,165.5]]]}"
+        "last_occupied": "{\"filename\":\"yoto-mini-3rd-gen-charging-dock_PLA_4h16m.gcode\",\"job_id\":\"000685\",\"object_height\":81.0,\"start_time\":1798233096.4319766}",
+        "outlines": "{\"filename\":\"yoto-mini-3rd-gen-charging-dock_PLA_4h16m.gcode\",\"objects\":[[[51.1,124.8],[51.5,123.3],[52.5,121.9],[53.9,121.0],[55.7,120.7],[221.6,120.7],[223.3,121.0],[224.4,121.6],[225.4,122.5],[225.9,123.5],[226.1,124.8],[226.1,186.7],[225.9,188.0],[225.2,189.1],[224.1,190.1],[222.8,190.6],[221.6,190.7],[55.7,190.7],[53.9,190.4],[52.9,189.9],[52.1,189.1],[51.5,188.2],[51.2,186.9],[51.1,124.8]],[[48.3,117.8],[229.0,117.8],[229.0,263.5],[48.3,263.5],[48.3,117.8]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -412,20 +412,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 9.534722222218711
+            "used_h": 13.373055555540372
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 9.534722222218711
+            "used_h": 13.373055555540372
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 9.534722222218711
+            "used_h": 13.373055555540372
           }
         },
-        "total_h": 9.534722222218711
+        "total_h": 13.373055555540372
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -582,7 +582,7 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 1.669540524482727
+        "heat_rate": 0.5991964340209961
       },
       "heater_bed": {
         "heat_rate": 16.631494522094727
