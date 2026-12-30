@@ -68,66 +68,6 @@
   "print_start_history": {
     "entries": [
       {
-        "heating": 248,
-        "phases": {
-          "HOMING": 9
-        },
-        "temp_bucket": 2,
-        "timestamp": 1798004876,
-        "total": 14,
-        "window": 1
-      },
-      {
-        "heating": 258,
-        "phases": {
-          "HOMING": 9
-        },
-        "temp_bucket": 2,
-        "timestamp": 1798006554,
-        "total": 14,
-        "window": 1
-      },
-      {
-        "heating": 458,
-        "phases": {
-          "HOMING": 11
-        },
-        "temp_bucket": 1,
-        "timestamp": 1798053761,
-        "total": 15,
-        "window": 1
-      },
-      {
-        "heating": 458,
-        "phases": {
-          "HOMING": 11
-        },
-        "temp_bucket": 1,
-        "timestamp": 1798056872,
-        "total": 15,
-        "window": 1
-      },
-      {
-        "heating": 353,
-        "phases": {
-          "HOMING": 11
-        },
-        "temp_bucket": 1,
-        "timestamp": 1798061702,
-        "total": 15,
-        "window": 1
-      },
-      {
-        "heating": 248,
-        "phases": {
-          "HOMING": 9
-        },
-        "temp_bucket": 2,
-        "timestamp": 1798062758,
-        "total": 14,
-        "window": 1
-      },
-      {
         "heating": 624,
         "phases": {
           "HOMING": 11
@@ -135,15 +75,6 @@
         "temp_bucket": 1,
         "timestamp": 1798232752,
         "total": 14,
-        "window": 1
-      },
-      {
-        "heating": 116,
-        "phases": {},
-        "skipped": [],
-        "temp_bucket": 2,
-        "timestamp": 1798233111,
-        "total": 23,
         "window": 1
       },
       {
@@ -177,27 +108,6 @@
         "window": 1
       },
       {
-        "heating": 1,
-        "phases": {
-          "SOAKING": 36
-        },
-        "temp_bucket": 2,
-        "timestamp": 1798605380,
-        "total": 49,
-        "window": 1
-      },
-      {
-        "heating": 167,
-        "phases": {
-          "HOMING": 6,
-          "SOAKING": 204
-        },
-        "temp_bucket": 2,
-        "timestamp": 1798606461,
-        "total": 214,
-        "window": 1
-      },
-      {
         "heating": 17,
         "phases": {
           "SOAKING": 198
@@ -217,6 +127,100 @@
         "timestamp": 1798614113,
         "total": 263,
         "window": 1
+      },
+      {
+        "heating": 1608,
+        "phases": {
+          "HOMING": 9,
+          "SOAKING": 2042
+        },
+        "temp_bucket": 1,
+        "timestamp": 1798646095,
+        "total": 2058,
+        "window": 1
+      },
+      {
+        "heating": 40,
+        "phases": {
+          "SOAKING": 10
+        },
+        "temp_bucket": 2,
+        "timestamp": 1798646259,
+        "total": 25,
+        "window": 1
+      },
+      {
+        "heating": 33,
+        "phases": {
+          "SOAKING": 142
+        },
+        "temp_bucket": 2,
+        "timestamp": 1798648028,
+        "total": 157,
+        "window": 1
+      },
+      {
+        "heating": 42,
+        "phases": {
+          "SOAKING": 146
+        },
+        "temp_bucket": 2,
+        "timestamp": 1798648261,
+        "total": 160,
+        "window": 1
+      },
+      {
+        "heating": 49,
+        "phases": {
+          "HOMING": 9,
+          "SOAKING": 417
+        },
+        "temp_bucket": 2,
+        "timestamp": 1798649850,
+        "total": 430,
+        "window": 1
+      },
+      {
+        "heating": 64,
+        "phases": {
+          "SOAKING": 232
+        },
+        "temp_bucket": 2,
+        "timestamp": 1798650179,
+        "total": 246,
+        "window": 1
+      },
+      {
+        "heating": 129,
+        "phases": {
+          "SOAKING": 28
+        },
+        "temp_bucket": 2,
+        "timestamp": 1798650346,
+        "total": 42,
+        "window": 1
+      },
+      {
+        "heating": 33,
+        "phases": {
+          "HOMING": 12,
+          "SOAKING": 162
+        },
+        "temp_bucket": 2,
+        "timestamp": 1798650987,
+        "total": 175,
+        "window": 1
+      },
+      {
+        "heating": 49,
+        "phases": {
+          "HOMING": 9,
+          "SOAKING": 201
+        },
+        "temp_bucket": 2,
+        "timestamp": 1798653321,
+        "total": 216,
+        "window": 1
       }
     ]
   },
@@ -229,8 +233,8 @@
         "toolhead_style": 0
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"OrcaPlug_v2_ABS_1h18m.gcode\",\"job_id\":\"00068D\",\"object_height\":48.0,\"start_time\":1798613850.2681594}",
-        "outlines": "{\"filename\":\"OrcaPlug_v2_ABS_1h18m.gcode\",\"objects\":[[[155.9,185.8],[215.8,185.8],[215.8,216.8],[155.9,216.8]],[[57.4,199.1],[65.9,175.6],[85.9,175.6],[85.9,196.6],[78.4,204.1],[57.4,204.1],[57.4,199.1]],[[222.1,89.5],[252.1,89.5],[252.1,119.5],[222.1,119.5],[222.1,89.5]],[[38.5,88.3],[60.5,88.3],[60.5,110.3],[38.5,110.3]],[[125.5,88.3],[155.5,88.3],[155.5,118.3],[125.5,118.3],[125.5,88.3]]]}"
+        "last_occupied": "{\"filename\":\"Assembly_ABS_1h1m.gcode\",\"job_id\":\"000696\",\"object_height\":15.0,\"start_time\":1798653104.7686071}",
+        "outlines": "{\"filename\":\"Assembly_ABS_1h1m.gcode\",\"objects\":[[[120.3,73.8],[120.6,72.0],[121.5,70.5],[147.6,41.3],[148.5,40.5],[149.6,40.0],[151.3,39.6],[191.9,39.7],[193.1,40.0],[194.2,40.5],[195.5,41.8],[196.0,42.9],[196.3,44.6],[196.3,240.7],[195.8,242.5],[195.1,243.4],[169.0,272.6],[167.9,273.6],[166.5,274.1],[165.3,274.3],[124.7,274.3],[123.0,273.7],[122.0,273.0],[120.9,271.7],[120.4,270.5],[120.3,269.3],[120.3,73.8]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -414,20 +418,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 28.190277777795487
+            "used_h": 29.232500000021204
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 28.190277777795487
+            "used_h": 29.232500000021204
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 28.190277777795487
+            "used_h": 29.232500000021204
           }
         },
-        "total_h": 28.190277777795487
+        "total_h": 29.232500000021204
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
