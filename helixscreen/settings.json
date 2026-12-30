@@ -68,36 +68,6 @@
   "print_start_history": {
     "entries": [
       {
-        "heating": 450,
-        "phases": {
-          "HOMING": 9
-        },
-        "temp_bucket": 1,
-        "timestamp": 1797911313,
-        "total": 13,
-        "window": 1
-      },
-      {
-        "heating": 282,
-        "phases": {
-          "HOMING": 9
-        },
-        "temp_bucket": 2,
-        "timestamp": 1797913704,
-        "total": 14,
-        "window": 1
-      },
-      {
-        "heating": 628,
-        "phases": {
-          "HOMING": 11
-        },
-        "temp_bucket": 1,
-        "timestamp": 1798001387,
-        "total": 15,
-        "window": 1
-      },
-      {
         "heating": 255,
         "phases": {
           "HOMING": 9
@@ -215,6 +185,37 @@
         "timestamp": 1798301217,
         "total": 12,
         "window": 1
+      },
+      {
+        "heating": 1,
+        "phases": {
+          "SOAKING": 36
+        },
+        "temp_bucket": 2,
+        "timestamp": 1798605380,
+        "total": 49,
+        "window": 1
+      },
+      {
+        "heating": 167,
+        "phases": {
+          "HOMING": 6,
+          "SOAKING": 204
+        },
+        "temp_bucket": 2,
+        "timestamp": 1798606461,
+        "total": 214,
+        "window": 1
+      },
+      {
+        "heating": 17,
+        "phases": {
+          "SOAKING": 198
+        },
+        "temp_bucket": 2,
+        "timestamp": 1798609352,
+        "total": 215,
+        "window": 1
       }
     ]
   },
@@ -227,8 +228,8 @@
         "toolhead_style": 0
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Organizer_kokardka_PLA_8h26m.gcode\",\"job_id\":\"000688\",\"object_height\":74.4,\"start_time\":1798301204.4885693}",
-        "outlines": "{\"filename\":\"Organizer_kokardka_PLA_8h26m.gcode\",\"objects\":[[[63.9,11.5],[233.9,11.5],[233.9,110.7],[63.9,110.7]],[[67.6,178.4],[237.5,178.4],[237.5,277.6],[67.6,277.6]]]}"
+        "last_occupied": "{\"filename\":\"temperature_tower_ABS_41m35s.gcode\",\"job_id\":\"00068B\",\"object_height\":100.0,\"start_time\":1798606246.8722265}",
+        "outlines": "{\"filename\":\"temperature_tower_ABS_41m35s.gcode\",\"objects\":[[[126.3,145.0],[167.1,145.1],[168.2,145.4],[169.2,145.9],[170.0,146.7],[170.7,147.7],[170.8,152.2],[170.0,153.3],[169.0,154.1],[167.8,154.7],[166.6,155.0],[126.3,155.0],[126.3,145.0]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -339,7 +340,7 @@
             "temperature_sensor BoxTurtle",
             "temperature_sensor OWLFC_Mini"
           ],
-          "timestamp": "2026-12-25T21:04:04Z"
+          "timestamp": "2026-12-30T04:50:23Z"
         },
         "optional": [
           "fan_generic internal_fan",
@@ -412,20 +413,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 24.998611111118116
+            "used_h": 26.040000000010497
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 24.998611111118116
+            "used_h": 26.040000000010497
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 24.998611111118116
+            "used_h": 26.040000000010497
           }
         },
-        "total_h": 24.998611111118116
+        "total_h": 26.040000000010497
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -582,7 +583,7 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.6000321507453918
+        "heat_rate": 0.32961219549179077
       },
       "heater_bed": {
         "heat_rate": 16.631494522094727
