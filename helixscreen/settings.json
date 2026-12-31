@@ -14,9 +14,9 @@
     "gcode_render_mode": 0,
     "glass_probe": {
       "board": "fbdev/4c/100bm/800x480/32bpp",
-      "frame_ms": 7.151616,
+      "frame_ms": 7.630397,
       "passed": false,
-      "version": "1.1.6 (0cae726)"
+      "version": "1.1.7 (439c3c5)"
     },
     "gpu_3d_blocked": false,
     "gpu_blur_blocked": false,
@@ -119,17 +119,6 @@
         "window": 1
       },
       {
-        "heating": 49,
-        "phases": {
-          "HOMING": 9,
-          "SOAKING": 201
-        },
-        "temp_bucket": 2,
-        "timestamp": 1798653321,
-        "total": 216,
-        "window": 1
-      },
-      {
         "heating": 42,
         "phases": {
           "HOMING": 13,
@@ -223,6 +212,16 @@
         "temp_bucket": 2,
         "timestamp": 1798701139,
         "total": 43,
+        "window": 1
+      },
+      {
+        "heating": 61,
+        "phases": {
+          "HOMING": 13
+        },
+        "temp_bucket": 2,
+        "timestamp": 1798738533,
+        "total": 14,
         "window": 1
       }
     ]
@@ -348,7 +347,7 @@
             "temperature_sensor BoxTurtle",
             "temperature_sensor OWLFC_Mini"
           ],
-          "timestamp": "2026-12-30T18:04:23Z"
+          "timestamp": "2026-12-31T17:34:51Z"
         },
         "optional": [
           "fan_generic internal_fan",
@@ -421,20 +420,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 43.4213888888116
+            "used_h": 43.72138888880877
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 43.4213888888116
+            "used_h": 43.72138888880877
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 43.4213888888116
+            "used_h": 43.72138888880877
           }
         },
-        "total_h": 43.4213888888116
+        "total_h": 43.72138888880877
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
