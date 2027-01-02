@@ -68,16 +68,6 @@
   "print_start_history": {
     "entries": [
       {
-        "heating": 592,
-        "phases": {
-          "HOMING": 8
-        },
-        "temp_bucket": 1,
-        "timestamp": 1798256507,
-        "total": 15,
-        "window": 1
-      },
-      {
         "heating": 629,
         "phases": {
           "HOMING": 9
@@ -106,59 +96,6 @@
         "temp_bucket": 1,
         "timestamp": 1798646095,
         "total": 2058,
-        "window": 1
-      },
-      {
-        "heating": 259,
-        "phases": {
-          "HOMING": 9,
-          "SOAKING": 386
-        },
-        "temp_bucket": 2,
-        "timestamp": 1798662804,
-        "total": 400,
-        "window": 1
-      },
-      {
-        "heating": 50,
-        "phases": {
-          "HOMING": 12,
-          "SOAKING": 202
-        },
-        "temp_bucket": 2,
-        "timestamp": 1798663790,
-        "total": 215,
-        "window": 1
-      },
-      {
-        "heating": 68,
-        "phases": {
-          "HOMING": 9,
-          "SOAKING": 296
-        },
-        "temp_bucket": 2,
-        "timestamp": 1798677579,
-        "total": 309,
-        "window": 1
-      },
-      {
-        "heating": 91,
-        "phases": {
-          "SOAKING": 440
-        },
-        "temp_bucket": 2,
-        "timestamp": 1798689210,
-        "total": 454,
-        "window": 1
-      },
-      {
-        "heating": 63,
-        "phases": {
-          "SOAKING": 198
-        },
-        "temp_bucket": 2,
-        "timestamp": 1798689497,
-        "total": 212,
         "window": 1
       },
       {
@@ -219,6 +156,66 @@
         "timestamp": 1798753540,
         "total": 13,
         "window": 1
+      },
+      {
+        "heating": 484,
+        "phases": {
+          "HOMING": 9
+        },
+        "temp_bucket": 1,
+        "timestamp": 1798832222,
+        "total": 13,
+        "window": 1
+      },
+      {
+        "heating": 17,
+        "phases": {
+          "HOMING": 12
+        },
+        "temp_bucket": 2,
+        "timestamp": 1798832542,
+        "total": 13,
+        "window": 1
+      },
+      {
+        "heating": 82,
+        "phases": {
+          "HOMING": 12
+        },
+        "temp_bucket": 2,
+        "timestamp": 1798833297,
+        "total": 13,
+        "window": 1
+      },
+      {
+        "heating": 199,
+        "phases": {
+          "HOMING": 9
+        },
+        "temp_bucket": 2,
+        "timestamp": 1798835233,
+        "total": 13,
+        "window": 1
+      },
+      {
+        "heating": 50,
+        "phases": {
+          "HOMING": 13
+        },
+        "temp_bucket": 2,
+        "timestamp": 1798836016,
+        "total": 14,
+        "window": 1
+      },
+      {
+        "heating": 182,
+        "phases": {
+          "HOMING": 9
+        },
+        "temp_bucket": 2,
+        "timestamp": 1798837414,
+        "total": 14,
+        "window": 1
       }
     ]
   },
@@ -231,8 +228,8 @@
         "toolhead_style": 0
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"2027 estrellas_PLA_53m20s.gcode\",\"job_id\":\"0006A3\",\"object_height\":4.0,\"start_time\":1798753527.707354}",
-        "outlines": "{\"filename\":\"2027 estrellas_PLA_53m20s.gcode\",\"objects\":[[[87.4,80.0],[92.6,50.7],[92.9,50.2],[138.1,36.9],[164.7,31.1],[168.4,31.0],[192.2,32.7],[193.8,32.9],[212.4,38.7],[218.3,40.7],[256.4,54.4],[256.6,54.8],[261.6,84.4],[240.2,171.4],[238.2,178.1],[235.8,184.6],[233.1,191.0],[230.9,195.4],[230.4,195.9],[229.5,196.1],[115.8,196.1],[114.7,195.8],[114.2,195.1],[112.2,191.0],[108.6,182.4],[105.7,173.6],[103.8,167.0],[102.4,160.2],[87.4,80.0]],[[38.0,208.9],[59.4,121.7],[61.5,115.0],[63.9,108.5],[67.6,100.0],[68.6,97.9],[69.1,97.3],[70.2,97.0],[183.9,97.0],[184.8,97.2],[185.3,97.7],[188.4,104.2],[191.8,112.8],[194.0,119.4],[196.3,128.4],[212.2,212.8],[207.1,242.2],[206.9,242.8],[161.5,256.2],[134.9,262.0],[131.2,262.1],[106.4,260.3],[87.3,254.4],[81.4,252.4],[43.4,238.8],[43.1,238.3],[38.0,208.9]]]}"
+        "last_occupied": "{\"filename\":\"2027 estrellas_PLA_1h10m.gcode\",\"job_id\":\"0006A9\",\"object_height\":22.8,\"start_time\":1798837400.3610063}",
+        "outlines": "{\"filename\":\"2027 estrellas_PLA_1h10m.gcode\",\"objects\":[[[98.5,100.3],[198.5,100.3],[198.5,199.8],[98.5,199.8],[98.5,100.3]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -343,7 +340,7 @@
             "temperature_sensor BoxTurtle",
             "temperature_sensor OWLFC_Mini"
           ],
-          "timestamp": "2026-12-31T17:34:51Z"
+          "timestamp": "2027-01-01T20:10:13Z"
         },
         "optional": [
           "fan_generic internal_fan",
@@ -416,20 +413,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 48.04666666654573
+            "used_h": 50.06749999986002
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 48.04666666654573
+            "used_h": 50.06749999986002
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 48.04666666654573
+            "used_h": 50.06749999986002
           }
         },
-        "total_h": 48.04666666654573
+        "total_h": 50.06749999986002
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
